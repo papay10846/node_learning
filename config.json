@@ -1,0 +1,9 @@
+{
+    "database" : "postgres",
+    "username" : "postgres",
+    "password" : "qwerty78",
+    "port": 5010,
+    "logging": false,
+    "host" : "localhost",
+    "dialect" : "postgres"
+}

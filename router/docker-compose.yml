@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  gangasagar_pg_master:
+    image: postgres:14.1
+    container_name: gangasagar_pg_master
+    restart: always
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=qwerty78
+    ports:
+      - '5010:5432'

@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  image:
+    build: .
+    container_name: learning
+    restart: always
+    ports:
+      - '5011:3001'
+    volumes:
+      - .:/learning
